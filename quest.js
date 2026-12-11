@@ -210,7 +210,12 @@ function glossary() {
       <p class="instruction">Tap a picture. Listen and say the word.</p>
       ${button('Listen to the instructions', 'help', { kind: 'quiet audio-button', icon: icons.sound })}
     </div>
-    <div class="cards glossary">${round.cards.map(card => cardButton(card, { glossary: true })).join('')}</div>`;
+    <div class="cards glossary">${round.cards.map(card => cardButton(card, { glossary: true })).join('')}</div>
+    <div class="scene-actions">
+      <button type="button" class="button primary" data-action="open" data-screen="missing">
+        Next: What’s Missing? ${icons.arrow}
+      </button>
+    </div>`;
 }
 
 function quiz(index, limit = 4) {
