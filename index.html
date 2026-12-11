@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f3d">
+  <meta name="description" content="A Christmas picture quest to practise first-term English vocabulary from Spotlight.">
+  <title>Christmas Picture Quest</title>
+  <link rel="icon" href="assets/art/parcel.webp" type="image/webp">
+  <link rel="preload" href="assets/art/workshop.webp" as="image">
+  <link rel="stylesheet" href="quest.css">
+  <script defer src="vocabulary.js"></script>
+  <script defer src="quest.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" type="button" data-action="home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Picture Quest<small id="edition"></small></span>
+      </button>
+      <button type="button" class="sound-toggle" id="sound" data-action="sound" aria-label="Sound" aria-pressed="true"></button>
+    </div>
+  </header>
+  <main class="shell" id="quest"></main>
+  <div class="sr-only" role="status" id="announcer"></div>
+  <noscript><p class="shell">Please turn on JavaScript to play Christmas Picture Quest.</p></noscript>
+</body>
+</html>
